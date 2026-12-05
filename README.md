@@ -4,7 +4,7 @@ Full-stack engineer in Cluj-Napoca, Romania, shipping production software since 
 
 ### What I work on
 
-- **Product engineering** at [v21 Creative Studio](https://github.com/v21-studio): Next.js, Convex, Supabase and Vercel apps, including AI agents (Vercel AI SDK, Anthropic).
+- **Product engineering** at [v21 Creative Studio](https://www.v21.studio/): Next.js, Convex, Supabase and Vercel apps, including AI agents (Vercel AI SDK, Anthropic).
 - **Release engineering**: self-hosted GitLab CI, Docker, Windows installers and services, Ansible rollouts.
 - **AI-first delivery**: Claude Code with multi-agent workflows; tests and code review as the gate.
 
