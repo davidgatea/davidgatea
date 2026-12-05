@@ -10,10 +10,11 @@ Full-stack engineer in Cluj-Napoca, Romania, shipping production software since 
 
 ### Open source
 
+- [Zed](https://github.com/zed-industries/zed), the open-source code editor: added [pasting external files into the project panel on macOS](https://github.com/zed-industries/zed/pull/49367) (Rust, merged March 2026)
+- [Assembly Runner](https://marketplace.visualstudio.com/items?itemName=GateaDavid.asmollydbg): a VS Code extension that builds NASM assembly and debugs it in OllyDbg, with 27,000+ installs ([source](https://github.com/davidgatea/vscode-assebmly-runner))
 - [Flask-Discord-Extended](https://github.com/davidgatea/Flask-Discord-Extended): Discord OAuth2 and bot commands for Flask, on [PyPI](https://pypi.org/project/Flask-Discord-Extended/)
 - [textmorph](https://github.com/davidgatea/text-morph): vector letter morphing, with a [live playground](https://text-morph-zeta.vercel.app)
 - [raycast-spell-check](https://github.com/davidgatea/raycast-spell-check): AI spell check in Raycast
-- [vscode-assebmly-runner](https://github.com/davidgatea/vscode-assebmly-runner): NASM and OllyDbg in VS Code
 
 ### Stack
 
