@@ -13,32 +13,40 @@ I'm a full-stack engineer in Cluj-Napoca, Romania. I build products end to end, 
 
 ## Work
 
-<table>
+<table align="left">
   <tr>
-    <td width="33%" valign="top">
+    <td width="280" height="300" valign="top">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/agents-dark.gif">
-        <img src="assets/agents-light.gif" width="255" alt="Three small agents in pixel art, taking turns to answer">
+        <img src="assets/agents-light.gif" width="252" alt="Three small agents in pixel art, taking turns to answer">
       </picture>
       <br>
       <b><a href="https://app.cosmolabs.co">Cosmo</a></b>
       <br>
       Back office for agencies, run with a team of three AI agents.
     </td>
-    <td width="33%" valign="top">
+  </tr>
+</table>
+<table align="left">
+  <tr>
+    <td width="280" height="300" valign="top">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/waiter-dark.gif">
-        <img src="assets/waiter-light.gif" width="255" alt="A waiter in pixel art carries an order from one table to another">
+        <img src="assets/waiter-light.gif" width="252" alt="A waiter in pixel art carries an order from one table to another">
       </picture>
       <br>
       <b>WME+</b>
       <br>
       Warehouse management and restaurant point of sale. About 100 waiters and managers use it every day.
     </td>
-    <td width="33%" valign="top">
+  </tr>
+</table>
+<table align="left">
+  <tr>
+    <td width="280" height="300" valign="top">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/factory-dark.gif">
-        <img src="assets/factory-light.gif" width="255" alt="A conveyor belt in pixel art that builds, tests and ships software, and stops a bug">
+        <img src="assets/factory-light.gif" width="252" alt="A conveyor belt in pixel art that builds, tests and ships software, and stops a bug">
       </picture>
       <br>
       <b>Release pipeline</b>
@@ -47,6 +55,8 @@ I'm a full-stack engineer in Cluj-Napoca, Romania. I build products end to end, 
     </td>
   </tr>
 </table>
+
+<br clear="all">
 
 Most of my work is in private client repositories, so [my website](https://www.gateadavid.com/#work) is the best place to see it.
 
